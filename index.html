@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="card">
+    <h2>BMI Calculator</h2>
+    <div class="unit-tog" id="unitToggle">
+      <button id="metricBtn" class="active">cm/kg</button>
+      <button id="imperialBtn">in/lb</button>
+    </div>
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="number" id="height" step="any" placeholder="Hight">
+    <input type="number" id="weight" step="any" placeholder="Weight">
+    <div class="btn-group">
+      <button id="calcBtn">Calculate</button>
+      <button id="resetBtn">Reset</button>
+      <button id="clearHistBtn">Clear History</button>
+    </div>
+    <div class="result" id="resultDiv">
+      <div class="bmi" id="bmiVal">—</div>
+      <div class="cat" id="catVal">WAIT</div>
+    </div>
+    <div class="history"><b> History (Last 10)</b>
+      <ul id="historyList">
+        <li>NO DATA</li>
+      </ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

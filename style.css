@@ -1,0 +1,156 @@
+ * {
+   box-sizing: border-box;
+   font-family: sans-serif;
+   margin: 0
+ }
+
+ body {
+   background: linear-gradient(145deg, #e0eafc, #cfdefa);
+   min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 16px
+ }
+
+ .card {
+   max-width: 500px;
+   width: 100%;
+   background: #ffffffcc;
+   backdrop-filter: blur(8px);
+   border-radius: 40px;
+   padding: 24px;
+   box-shadow: 0 20px 40px #00000030
+ }
+
+ h2 {
+   margin: 0 0 12px;
+   color: #1f3a5f
+ }
+
+ .unit-tog {
+   display: flex;
+   gap: 8px;
+   background: #dfe8f3;
+   padding: 5px;
+   border-radius: 40px;
+   margin: 15px 0
+ }
+
+ .unit-tog button {
+   flex: 1;
+   border: 0;
+   padding: 10px;
+   border-radius: 30px;
+   font-weight: 700;
+   background: transparent;
+   cursor: pointer
+ }
+
+ .unit-tog .active {
+   background: #fff;
+   box-shadow: 0 4px 10px #00000020
+ }
+
+ input,
+ button {
+   width: 100%;
+   padding: 14px 18px;
+   margin: 6px 0;
+   border-radius: 40px;
+   border: 2px solid #fff;
+   font-size: 16px;
+   outline: none
+ }
+
+ input:focus {
+   border-color: #4d7bc0;
+   background: #fff
+ }
+
+ .btn-group {
+   display: flex;
+   gap: 8px
+ }
+
+ .btn-group button {
+   flex: 1;
+   background: #fff;
+   font-weight: 600;
+   border: 1px solid #cdddf5
+ }
+
+ #calcBtn {
+   background: #1e3a5f;
+   color: #fff
+ }
+
+ .result {
+   background: #eef3fc;
+   border-radius: 32px;
+   padding: 20px;
+   margin: 15px 0;
+   text-align: center;
+   transition: .2s
+ }
+
+ .result .bmi {
+   font-size: 3rem;
+   font-weight: 800
+ }
+
+ .result .cat {
+   font-size: 1.6rem
+ }
+
+ .uw {
+   background: #fff1d2 !important;
+   box-shadow: 0 0 0 3px #f7b731
+ }
+
+ .nw {
+   background: #daf4e2 !important;
+   box-shadow: 0 0 0 3px #2ecc71
+ }
+
+ .ow {
+   background: #ffe2c3 !important;
+   box-shadow: 0 0 0 3px #f39c12
+ }
+
+ .ob {
+   background: #fed6d6 !important;
+   box-shadow: 0 0 0 3px #e74c3c
+ }
+
+ .history {
+   background: #e4ebf9;
+   border-radius: 32px;
+   padding: 18px;
+   margin-top: 16px
+ }
+
+ .history ul {
+   list-style: none;
+   padding: 0;
+   margin: 8px 0 0;
+   max-height: 160px;
+   overflow-y: auto
+ }
+
+ .history li {
+   background: #ffffffb0;
+   padding: 8px 16px;
+   border-radius: 40px;
+   margin: 5px 0;
+   display: flex;
+   justify-content: space-between
+ }
+
+ .badge {
+   background: #1e3a5f;
+   color: #fff;
+   border-radius: 40px;
+   padding: 2px 14px;
+   font-size: 14px
+ }
